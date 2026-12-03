@@ -37,6 +37,7 @@
 - [曲面沒有通解——機器做形，人做面](https://ondesignlabltd.com/journal/residence-c-curves/)：曲面石材為什麼機器只能下料、霧面只能手磨；浴室圓角用 3D 列印直接成型當基底；樑身造型側板讓投影機不露臉
 - [這一面石頭，是用手捏出來的](https://ondesignlabltd.com/journal/canyon-wall/)：商業空間裡一面自由曲面的岩層牆：圖畫不出來就沒有人做得出來，到現場一個點一個點捏出形狀，再切成件、刻好、拼回同一塊（[English](https://ondesignlabltd.com/en/journal/canyon-wall/)）
 - [看不到結構，是因為結構被光吃掉了](https://ondesignlabltd.com/journal/glowing-counter/)：看起來是桌面，卻要承重。發光檯面的中間一定要撐，撐在哪，影子就在哪。我們換了一種撐法，整條 8.1 公尺都亮著，放上東西也不塌。（[English](https://ondesignlabltd.com/en/journal/glowing-counter/)）
+- [天花能拉多高，是一支管的粗細決定的](https://ondesignlabltd.com/journal/hard-duct-false-beam/)：天花能拉多高，是冷氣風管的粗細決定的。軟管要送同樣的風只能變粗，假樑被撐大，天花只好往下掉。改成圓的硬管，天花回到 300 公分。（[English](https://ondesignlabltd.com/en/journal/hard-duct-false-beam/)）
 - [設計流程 Process](https://ondesignlabltd.com/process/)：五階段流程——品牌理解、空間策略、設計發展、施工監造、交付
 - [Contact](https://ondesignlabltd.com/contact/)：聯絡方式
 - English versions: [FAQ (EN)](https://ondesignlabltd.com/en/faq/)、[Journal (EN)](https://ondesignlabltd.com/en/journal/)
