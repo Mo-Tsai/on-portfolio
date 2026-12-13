@@ -14,6 +14,7 @@
     if (!a) return;
     var h = a.getAttribute('href') || '', p = location.pathname;
     if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { page_path: p });
+    else if (h.indexOf('tel:') === 0) gtag('event', 'contact_phone', { page_path: p });
     else if (/instagram\.com/i.test(h)) gtag('event', 'contact_instagram', { page_path: p });
     else if (/(^|\/)contact\/?$/.test(h.split('#')[0].split('?')[0])) gtag('event', 'contact_page_click', { page_path: p });
   });
@@ -25,6 +26,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact — ON Design Lab</title>
   <meta name="description" content="Get in touch with ON Design Lab. Enquiries for commercial and residential space design.">
+<meta property="og:title" content="Contact — ON Design Lab">
+<meta property="og:description" content="Get in touch with ON Design Lab. Enquiries for commercial and residential space design.">
+<meta property="og:image" content="https://ondesignlabltd.com/assets/og-on.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ondesignlabltd.com/en/contact/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "url": "https://ondesignlabltd.com/en/contact/",
+  "name": "Contact — ON Design Lab",
+  "inLanguage": "en",
+  "mainEntity": {
+    "@type": "ProfessionalService",
+    "@id": "https://ondesignlabltd.com/#organization",
+    "name": "ON Design Lab",
+    "url": "https://ondesignlabltd.com/",
+    "email": "info@ondesignlabltd.com",
+    "telephone": "+886-2-2506-6862",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12F-5, No. 7, Sec. 3, Xinsheng N. Rd.",
+      "addressLocality": "Zhongshan Dist., Taipei City",
+      "postalCode": "10432",
+      "addressCountry": "TW"
+    }
+  }
+}
+</script>
   <link rel="canonical" href="https://ondesignlabltd.com/en/contact/">
   <link rel="alternate" hreflang="zh-Hant" href="https://ondesignlabltd.com/contact/">
   <link rel="alternate" hreflang="en" href="https://ondesignlabltd.com/en/contact/">
@@ -64,14 +97,19 @@
     <p class="desc-en">帶著平面圖和想法來聊，不用先決定。我們會先告訴你能不能做、大概會卡在哪。</p>
     <div class="bring">
       <p class="bring-label">When you write, please include</p>
-      <p class="bring-item"><span>Commercial</span>Type of business, location and floor area, budget, target opening date, lease status. For food and beverage, also the average spend per guest and the number of seats.</p>
-      <p class="bring-item"><span>Residential</span>Location and floor area, how many people will live there, budget, target move-in date, and whether you have a floor plan.</p>
+      <p class="bring-item"><span>Commercial</span>Location, floor area, and target opening date.</p>
+      <p class="bring-item"><span>Residential</span>Location, floor area, and target move-in date.</p>
+      <p class="bring-item">Everything else can wait until we meet.</p>
     </div>
     <p style="margin-top: 24px; font-size:12.8px; color:#8a8a82; letter-spacing:0.06em; opacity:.5;">We typically respond within 2 business days.</p>
     <p style="margin-top: 6px; font-size:12.8px; color:#8a8a82; letter-spacing:0.06em; opacity:.28; font-style:italic;">我們通常在 2 個工作天內回覆。</p>
     <p style="margin-top: 40px;">
       <a href="mailto:info@ondesignlabltd.com" style="font-size:16px; color:#c8c7c0; letter-spacing:0.08em; text-decoration:none; border-bottom: 0.5px solid #4a4a44; padding-bottom:2px;">info@ondesignlabltd.com</a>
     </p>
+    <p style="margin-top: 16px;">
+      <a href="tel:+886225066862" style="font-size:16px; color:#c8c7c0; letter-spacing:0.08em; text-decoration:none; border-bottom: 0.5px solid #4a4a44; padding-bottom:2px;">+886 2 2506 6862</a>
+    </p>
+    <p style="margin-top: 16px; font-size:16px; font-weight:400; line-height:1.85; color:#9a9a92; letter-spacing:0.02em;">12F-5, No. 7, Sec. 3, Xinsheng N. Rd., Zhongshan Dist., Taipei City 10432, Taiwan</p>
     <p style="margin-top: 16px;">
       <a href="https://www.instagram.com/ondesignlabltd/" target="_blank" rel="noopener" style="font-size:12.8px; color:#8a8a82; letter-spacing:0.08em; text-decoration:none; border-bottom: 0.5px solid #3a3a34; padding-bottom:2px;">Instagram @ondesignlabltd</a>
     </p>

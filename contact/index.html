@@ -14,6 +14,7 @@
     if (!a) return;
     var h = a.getAttribute('href') || '', p = location.pathname;
     if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { page_path: p });
+    else if (h.indexOf('tel:') === 0) gtag('event', 'contact_phone', { page_path: p });
     else if (/instagram\.com/i.test(h)) gtag('event', 'contact_instagram', { page_path: p });
     else if (/(^|\/)contact\/?$/.test(h.split('#')[0].split('?')[0])) gtag('event', 'contact_page_click', { page_path: p });
   });
@@ -25,6 +26,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact — ON Design Lab</title>
   <meta name="description" content="與 ON Design Lab 聯繫。商業空間、住家空間設計諮詢與合作洽詢。">
+<meta property="og:title" content="Contact — ON Design Lab">
+<meta property="og:description" content="與 ON Design Lab 聯繫。商業空間、住家空間設計諮詢與合作洽詢。">
+<meta property="og:image" content="https://ondesignlabltd.com/assets/og-on.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ondesignlabltd.com/contact/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "url": "https://ondesignlabltd.com/contact/",
+  "name": "Contact — ON Design Lab",
+  "inLanguage": "zh-Hant",
+  "mainEntity": {
+    "@type": "ProfessionalService",
+    "@id": "https://ondesignlabltd.com/#organization",
+    "name": "ON Design Lab",
+    "url": "https://ondesignlabltd.com/",
+    "email": "info@ondesignlabltd.com",
+    "telephone": "+886-2-2506-6862",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "新生北路三段7號12樓之5",
+      "addressLocality": "台北市中山區",
+      "postalCode": "10432",
+      "addressCountry": "TW"
+    }
+  }
+}
+</script>
   <link rel="canonical" href="https://ondesignlabltd.com/contact/">
 <link rel="alternate" hreflang="zh-Hant" href="https://ondesignlabltd.com/contact/">
 <link rel="alternate" hreflang="en" href="https://ondesignlabltd.com/en/contact/">
@@ -64,14 +97,19 @@
     <p class="desc-en">Bring your floor plan and your ideas. Nothing needs to be decided yet. We will tell you first whether it can be done, and roughly where it will get stuck.</p>
     <div class="bring">
       <p class="bring-label">來信請附</p>
-      <p class="bring-item"><span>商業空間</span>業種、地點與坪數、預算、預計開幕時間、租約狀況。餐飲再加客單價、座位數。</p>
-      <p class="bring-item"><span>住家</span>地點與坪數、幾人住、預算、預計入住時間、有沒有平面圖。</p>
+      <p class="bring-item"><span>商業空間</span>地點、坪數、預計開幕或啟用時間。</p>
+      <p class="bring-item"><span>住家</span>地點、坪數、預計入住時間。</p>
+      <p class="bring-item">其餘見面再談。</p>
     </div>
     <p style="margin-top: 24px; font-size:12.8px; color:#8a8a82; letter-spacing:0.06em; opacity:.5;">我們通常在 2 個工作天內回覆。</p>
     <p style="margin-top: 6px; font-size:12.8px; color:#8a8a82; letter-spacing:0.06em; opacity:.28; font-style:italic;">We typically respond within 2 business days.</p>
     <p style="margin-top: 40px;">
       <a href="mailto:info@ondesignlabltd.com" style="font-size:16px; color:#c8c7c0; letter-spacing:0.08em; text-decoration:none; border-bottom: 0.5px solid #4a4a44; padding-bottom:2px;">info@ondesignlabltd.com</a>
     </p>
+    <p style="margin-top: 16px;">
+      <a href="tel:+886225066862" style="font-size:16px; color:#c8c7c0; letter-spacing:0.08em; text-decoration:none; border-bottom: 0.5px solid #4a4a44; padding-bottom:2px;">02-2506-6862</a>
+    </p>
+    <p style="margin-top: 16px; font-size:16px; font-weight:400; line-height:1.85; color:#9a9a92; letter-spacing:0.02em;">10432 台北市中山區新生北路三段7號12樓之5</p>
     <p style="margin-top: 16px;">
       <a href="https://www.instagram.com/ondesignlabltd/" target="_blank" rel="noopener" style="font-size:12.8px; color:#8a8a82; letter-spacing:0.08em; text-decoration:none; border-bottom: 0.5px solid #3a3a34; padding-bottom:2px;">Instagram @ondesignlabltd</a>
     </p>
