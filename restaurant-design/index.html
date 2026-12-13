@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6VJY51HQTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6VJY51HQTQ');
+  // ON-contact-tracking：有人點 Email、Instagram 或 Contact 時送一筆 GA 事件（詢問追蹤）
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', p = location.pathname;
+    if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { page_path: p });
+    else if (h.indexOf('tel:') === 0) gtag('event', 'contact_phone', { page_path: p });
+    else if (/instagram\.com/i.test(h)) gtag('event', 'contact_instagram', { page_path: p });
+    else if (/(^|\/)contact\/?$/.test(h.split('#')[0].split('?')[0])) gtag('event', 'contact_page_click', { page_path: p });
+  });
+</script>
+
+  <meta charset="UTF-8">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>餐飲空間設計 — ON Design Lab</title>
+  <meta name="description" content="ON Design Lab 的餐飲空間設計：10 個案例依規模整理（13 到 300 坪，含餐廳、酒吧、會員制酒窖），以及合作方式與怎麼開始。">
+  <link rel="canonical" href="https://ondesignlabltd.com/restaurant-design/">
+<meta property="og:title" content="餐飲空間設計 — ON Design Lab">
+<meta property="og:description" content="ON Design Lab 的餐飲空間設計：10 個案例依規模整理（13 到 300 坪，含餐廳、酒吧、會員制酒窖），以及合作方式與怎麼開始。">
+<meta property="og:image" content="https://ondesignlabltd.com/assets/og-on.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ondesignlabltd.com/restaurant-design/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --bg: #0e0e0c; --bg2: #141412; --bg3: #1a1a17;
+    --line: #252520; --white: #f0efe8;
+    --muted: #4a4a44; --dim: #2a2a26; --accent: #666660;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: var(--font); background: var(--bg); color: var(--white); }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 20px 40px; border-bottom: 0.5px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 100; }
+  .nav-logo { font-size: 12.8px; font-weight: 400; letter-spacing: 0.26em; text-transform: uppercase; color: var(--white); text-decoration: none; }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-link { font-size: 12.8px; font-weight: 400; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 0.5px solid transparent; transition: all 0.2s; }
+  .nav-link:hover { color: var(--white); border-color: var(--white); }
+  .nav-link.active { color: var(--white); border-color: var(--white); }
+
+  .opening { padding: 64px 40px 48px; border-bottom: 0.5px solid var(--line); max-width: 720px; margin: 0 auto; }
+  .question { font-size: clamp(25px, 4vw, 39px); font-weight: 300; font-style: italic; letter-spacing: 0.02em; line-height: 1.25; color: var(--white); margin-bottom: 14px; }@media(min-width:975px){.question{font-weight:200}}
+  .question-zh { font-size: 16px; font-weight: 400; color: var(--accent); letter-spacing: 0.05em; line-height: 1.85; }
+
+  .xx { max-width: 720px; margin: 0 auto; padding: 24px 40px 64px; }
+  .faq-item { border-bottom: 0.5px solid var(--line); padding: 32px 0; }
+  .faq-q { font-size: 16px; font-weight: 400; letter-spacing: 0.04em; color: #c8c7c0; margin-bottom: 14px; line-height: 1.6; }
+  .faq-q::before { content: "Q"; font-size: 12.8px; letter-spacing: 0.2em; color: var(--muted); margin-right: 12px; }
+  .faq-a { font-size: 16px; font-weight: 400; line-height: 1.85; color: #8a8a82; letter-spacing: 0.02em; }
+
+  .bottom { padding: 24px 40px; display: flex; gap: 32px; font-size: 12.8px; letter-spacing: 0.2em; text-transform: uppercase; }
+  .bottom a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
+  .bottom a:hover { color: var(--white); }
+
+  @media (max-width: 768px) {
+    .opening { padding: 48px 24px 36px; }
+    .xx { padding: 16px 24px 48px; }
+    .faq-item { padding: 24px 0; }
+  }
+
+/* mobile nav */
+@media (max-width: 640px) {
+  .nav { flex-direction: column; align-items: flex-start; gap: 12px; padding: 14px 24px; }
+  .nav-links { gap: 16px; flex-wrap: wrap; row-gap: 8px; }
+}
+
+  .wrap2 { max-width: 860px; margin: 0 auto; padding: 0 40px; }
+  .sec { padding: 56px 0; border-bottom: 0.5px solid var(--line); }
+  .sec-label { font-size: 12.8px; font-weight: 400; letter-spacing: 0.22em; color: #8a8a82; margin-bottom: 20px; }
+  .lead { font-size: 20px; font-weight: 300; line-height: 1.7; color: var(--white); letter-spacing: 0.02em; }
+  .body { font-size: 16px; font-weight: 400; line-height: 1.85; color: #9a9a92; letter-spacing: 0.02em; }
+  .btn { display: inline-block; margin-top: 28px; font-size: 16px; font-weight: 400; letter-spacing: 0.08em; color: #c8c7c0; text-decoration: none; border-bottom: 0.5px solid #4a4a44; padding-bottom: 2px; }
+  .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .case { text-decoration: none; color: inherit; display: block; }
+  .case img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; background: var(--bg2); }
+  .case-name { font-size: 16px; font-weight: 400; color: #c8c7c0; margin: 14px 0 6px; letter-spacing: 0.04em; }
+  .case-line { font-size: 12.8px; font-weight: 400; line-height: 1.85; color: #8a8a82; letter-spacing: 0.04em; }
+  .steps { list-style: none; counter-reset: s; }
+  .steps li { counter-increment: s; display: flex; gap: 20px; padding: 14px 0; border-top: 0.5px solid var(--line); font-size: 16px; line-height: 1.85; color: #9a9a92; }
+  .steps li::before { content: "0" counter(s); font-size: 12.8px; letter-spacing: 0.2em; color: var(--muted); padding-top: 4px; min-width: 28px; }
+  .steps b { font-weight: 400; color: #c8c7c0; margin-right: 10px; }
+  .qa { padding: 22px 0; border-top: 0.5px solid var(--line); }
+  .qa .faq-q { margin-bottom: 8px; }
+  .more { display: inline-block; margin-top: 22px; font-size: 12.8px; letter-spacing: 0.12em; color: #8a8a82; text-decoration: none; border-bottom: 0.5px solid #3a3a34; padding-bottom: 2px; }
+  .start a { color: #c8c7c0; text-decoration: none; border-bottom: 0.5px solid #4a4a44; padding-bottom: 2px; }
+  .start p { margin-bottom: 10px; }
+  .reads { list-style: none; }
+  .reads li { padding: 12px 0; border-top: 0.5px solid var(--line); }
+  .reads a { font-size: 16px; font-weight: 400; color: #c8c7c0; text-decoration: none; letter-spacing: 0.02em; }
+  @media (max-width: 768px) { .wrap2 { padding: 0 24px; } .sec { padding: 40px 0; } .cases { grid-template-columns: 1fr; } }
+  .bands { margin-top: 28px; }
+  .band { margin-bottom: 28px; }
+  .band-h { font-size: 12.8px; letter-spacing: 0.14em; color: #8a8a82; margin-bottom: 6px; }
+  .band-h span { color: #c8c7c0; margin-right: 14px; font-size: 16px; letter-spacing: 0.06em; }
+  .row { display: grid; grid-template-columns: 80px 1.4fr 1.2fr 70px 56px; gap: 16px; padding: 10px 0; align-items: center; border-top: 0.5px solid var(--line); text-decoration: none; font-size: 16px; line-height: 1.6; color: #9a9a92; }
+  .row:hover .r-n { color: var(--white); }
+  .r-i { width: 80px; height: 60px; object-fit: cover; display: block; background: var(--bg2); }
+  .r-n { color: #c8c7c0; } .r-a, .r-y { text-align: right; }
+  @media (max-width: 768px) { .row { grid-template-columns: 80px 1fr 64px; gap: 12px; } .r-t { grid-column: 2; grid-row: 2; font-size: 12.8px; color: #8a8a82; } .r-n { grid-column: 2; grid-row: 1; } .r-i { grid-row: 1 / span 2; } .r-y { display: none; } .r-a { grid-column: 3; grid-row: 1 / span 2; } }
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/NotoSansTC-ON.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/type.css?v=2.57">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..500&amp;display=swap" media="print" onload="this.media='all'">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-logo on-logo" href="/"><img class="on-mark" src="/assets/ON_mark_white.png" alt="ON" width="44" height="22"><span class="on-word">Design Lab</span></a>
+  <div class="nav-links">
+    <a class="nav-link active" href="/commercial/">Commercial</a>
+    <a class="nav-link" href="/residential/">Residential</a>
+    <a class="nav-link" href="/info/">Info</a>
+    <a class="nav-link" href="/journal/">Journal</a>
+    <a class="nav-link" href="/faq/">FAQ</a>
+    <a class="nav-link" href="/contact/">Contact</a>
+    <a class="nav-link" href="/en/">EN</a>
+  </div>
+</nav>
+
+<div class="opening">
+  <p class="question">Restaurant design,<br>from brand logic.</p>
+  <p class="question-zh">餐飲空間設計。主理人本身也經營餐飲品牌，我們看一間餐廳，先看營運，再談風格。</p>
+  <a class="btn" href="/contact/">來聊聊 Contact →</a>
+</div>
+
+<div class="wrap2">
+  <section class="sec">
+    <p class="sec-label">我們做過的餐飲空間 PROJECTS</p>
+    <p class="lead">10 個案子，從 13 坪到 300 坪。找跟您差不多大的看。</p>
+    <div class="bands"><div class="band"><p class="band-h"><span>小店</span>20 坪以內</p><a class="row" href="/commercial/monte/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/monte.webp" alt="" width="80" height="60"><span class="r-n">Monte</span><span class="r-t">開放廚房餐廳</span><span class="r-a">13 坪</span><span class="r-y">2025</span></a><a class="row" href="/commercial/vdf-wine-bar/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/vdf-wine-bar.webp" alt="" width="80" height="60"><span class="r-n">VDF Wine Bar</span><span class="r-t">葡萄酒吧</span><span class="r-a">14 坪</span><span class="r-y">2026</span></a></div><div class="band"><p class="band-h"><span>中型</span>30 到 65 坪</p><a class="row" href="/commercial/belvoir/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/belvoir.webp" alt="" width="80" height="60"><span class="r-n">Belvoir 河狸</span><span class="r-t">歐式餐酒館</span><span class="r-a">30 坪</span><span class="r-y">2026</span></a><a class="row" href="/commercial/lezun/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/lezun.webp" alt="" width="80" height="60"><span class="r-n">樂樽爐端燒</span><span class="r-t">爐端燒</span><span class="r-a">30 坪</span><span class="r-y">2022</span></a><a class="row" href="/commercial/fire-play/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/fire-play.webp" alt="" width="80" height="60"><span class="r-n">Fire Play</span><span class="r-t">餐廳</span><span class="r-a">33 坪</span><span class="r-y">2020</span></a><a class="row" href="/commercial/elle-cafe/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/elle-cafe.webp" alt="" width="80" height="60"><span class="r-n">ELLE Café</span><span class="r-t">咖啡館</span><span class="r-a">48 坪</span><span class="r-y">2023</span></a><a class="row" href="/commercial/cava-baja/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/cava-baja.webp" alt="" width="80" height="60"><span class="r-n">Cava Baja</span><span class="r-t">西班牙餐酒館</span><span class="r-a">54 坪</span><span class="r-y">2024</span></a><a class="row" href="/commercial/de-nuit/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/de-nuit.webp" alt="" width="80" height="60"><span class="r-n">de nuit</span><span class="r-t">法式料理</span><span class="r-a">65 坪</span><span class="r-y">2019</span></a></div><div class="band"><p class="band-h"><span>大型</span>100 坪以上</p><a class="row" href="/commercial/iron-chef/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/iron-chef.webp" alt="" width="80" height="60"><span class="r-n">IRON CHEF</span><span class="r-t">鐵板燒</span><span class="r-a">110 坪</span><span class="r-y">2025</span></a><a class="row" href="/commercial/la-vie-wine/"><img class="r-i" loading="lazy" src="/images/rd-thumbs/la-vie-wine.webp" alt="" width="80" height="60"><span class="r-n">La Vie Wine 樂活酒窖</span><span class="r-t">會員制酒窖</span><span class="r-a">300 坪</span><span class="r-y">2019</span></a></div></div>
+    <a class="more" href="/commercial/">用圖片看全部商業空間 →</a>
+  </section>
+
+  <section class="sec">
+    <p class="sec-label">合作方式 PROCESS &amp; FAQ</p>
+    <p class="body">設計流程分五個階段，每一步您確認了才往下走。商業空間每案單獨報價，不用坪數算；開多家店，之後的店只收製圖調整費。</p>
+    <a class="more" href="/process/">設計流程 Process →</a>　<a class="more" href="/faq/">常見問題 FAQ →</a>
+  </section>
+
+  <section class="sec start">
+    <p class="sec-label">怎麼開始 START</p>
+    <p class="lead">先寄地點、坪數、預計開幕時間，其餘見面再談。</p>
+    <p class="body" style="margin-top:20px">我們通常在 2 個工作天內回覆。</p>
+    <p class="body" style="margin-top:20px"><a href="mailto:info@ondesignlabltd.com">info@ondesignlabltd.com</a></p>
+    <p class="body"><a href="tel:+886225066862">02-2506-6862</a></p>
+    <p class="body"><a href="https://www.instagram.com/ondesignlabltd/" target="_blank" rel="noopener">Instagram @ondesignlabltd</a></p>
+  </section>
+
+  <section class="sec" style="border-bottom:0">
+    <p class="sec-label">延伸閱讀 JOURNAL</p>
+    <ul class="reads">
+      <li><a href="/journal/before-you-open-a-restaurant/">開餐廳前，設計師會要您先準備什麼</a></li>
+      <li><a href="/journal/restaurant-design-timeline/">餐廳設計要多久、怎麼算費用？從開幕日往回推的那張時間表</a></li>
+      <li><a href="/journal/restaurant-fitout-budget/">餐廳裝潢預算怎麼抓，哪些地方最容易超支</a></li>
+    </ul>
+  </section>
+</div>
+
+<div class="bottom">
+  <a href="/commercial/">← Commercial</a>
+  <a href="/contact/">Contact →</a>
+</div>
+
+<script src="/assets/js/nav.js" defer></script>
+<script src="/assets/js/sound.js" defer></script>
+</body>
+</html>
