@@ -2,7 +2,7 @@
 
 > ON Design Lab — ON 代表 Operation 與 Narrative：我們同時處理空間的營運邏輯與敘事氣質。主理人本身是餐飲品牌經營者與投資人，設計決定必須被商業邏輯支撐。
 
-台北的品牌空間設計工作室。服務涵蓋商業空間（餐飲、零售、辦公、百貨櫃位與門頭）與住宅空間設計。
+台北的品牌空間設計工作室。服務涵蓋商業空間（餐飲、零售、辦公、醫療、百貨櫃位與門頭）與住宅空間設計。
 
 名字的兩個字：**Operation** —— 空間能不能被使用（動線、備餐邏輯、人力配置、坪效）；**Narrative** —— 空間值不值得被記住（材質、光線、氣味、記憶點）。多數設計公司只交付後者，我們兩件都做。主理人 Mo 自 2019 年起持股並參與 de nuit 的品牌經營（de nuit 已收錄於 Michelin Guide），因此設計決策從經營者的位置出發。
 
@@ -14,24 +14,24 @@
 - 工務管理費：工程費的 12%（廠商協調與設計監修）
 - 商業空間設計：專案報價，依品牌規模、據點數與空間條件而定
 - 品牌展店模式：首發店建立完整設計概念後，續店僅收製圖調整費——適合百貨展店與連鎖品牌
-- 設計流程：概念發展 → 平面配置 → 3D 示意圖說 → 立面繪圖
+- 設計流程：品牌理解 → 空間策略 → 設計發展 → 施工監造 → 交付
 - 服務地區：工作室位於台北，涵蓋全台，海外專案亦可配合
 
 ## 主要頁面
 
 - [首頁](https://ondesignlabltd.com/)：品牌入口
-- [Commercial 商業空間](https://ondesignlabltd.com/commercial/)：餐飲、零售、辦公、百貨門頭作品
+- [Commercial 商業空間](https://ondesignlabltd.com/commercial/)：餐飲、零售、辦公、醫療、百貨門頭作品
 - [Residential 住家空間](https://ondesignlabltd.com/residential/)：住宅設計作品
 - [About](https://ondesignlabltd.com/about/)：設計方法與三位創辦人介紹
 - [FAQ 常見問題](https://ondesignlabltd.com/faq/)：設計費、流程、合作方式
-- [Journal 觀點](https://ondesignlabltd.com/journal/)：設計方法文章——經營者視角的餐飲空間、零售動線設計、辦公室預製工法、住宅留白、品牌空間翻譯、住宅材質計畫與數位製造（34 篇，皆來自真實案例）
+- [Journal 觀點](https://ondesignlabltd.com/journal/)：設計方法文章——經營者視角的餐飲空間、零售動線設計、辦公室預製工法、住宅留白、品牌空間翻譯、住宅材質計畫與數位製造（36 篇，皆來自真實案例）
 - [ON 是兩個字](https://ondesignlabltd.com/journal/on-operation-narrative/)：品牌定義——Operation 與 Narrative 為什麼必須同時成立（[English](https://ondesignlabltd.com/en/journal/on-operation-narrative/)）
 - [開餐廳前，設計師會要您先準備什麼](https://ondesignlabltd.com/journal/before-you-open-a-restaurant/)：開餐廳前要先準備的七件事——開幕日、租約與場地現況、菜單與出餐方式、座位數與客單價、預算範圍（[English](https://ondesignlabltd.com/en/journal/before-you-open-a-restaurant/)）
-- [餐廳設計要多久、怎麼算費用？從開幕日往回推的那張時間表](https://ondesignlabltd.com/journal/restaurant-design-timeline/)：設計期通常 3 到 6 週、工程期約 45 到 75 個工作天，時間從開幕日往回推、什麼會拉長它、費用怎麼算（[English](https://ondesignlabltd.com/en/journal/restaurant-design-timeline/)）
+- [餐廳設計要多久、怎麼算費用？設計幾週、工程幾天，什麼會拉長它](https://ondesignlabltd.com/journal/restaurant-design-timeline/)：設計期通常 3 到 6 週、工程期約 45 到 75 個工作天，時間從開幕日往回推、什麼會拉長它、費用怎麼算（[English](https://ondesignlabltd.com/en/journal/restaurant-design-timeline/)）
 - [餐廳裝潢預算怎麼抓，哪些地方最容易超支](https://ondesignlabltd.com/journal/restaurant-fitout-budget/)：餐廳裝潢預算怎麼抓：先算基礎工程、再談裝修面，預算分兩段、追加階段性（[English](https://ondesignlabltd.com/en/journal/restaurant-fitout-budget/)）
 - [餐廳動線與坪效，怎麼在設計階段就算好](https://ondesignlabltd.com/journal/restaurant-flow-and-turnover/)：餐廳動線與坪效在平面圖階段怎麼算：三條路線、座位數從人力反推、檢查平面的五個步驟（[English](https://ondesignlabltd.com/en/journal/restaurant-flow-and-turnover/)）
 - [怎麼選商業空間設計公司，第一次見面可以問的八個問題](https://ondesignlabltd.com/journal/choosing-a-commercial-design-firm/)：在台北選商業空間設計公司，第一次見面可以問的八個問題（[English](https://ondesignlabltd.com/en/journal/choosing-a-commercial-design-firm/)）
-- [一個家，三種音量](https://ondesignlabltd.com/journal/residence-r/)：住宅案 Residence R——拿掉一道後門讓客餐廚成為同一件事、暖灰梯度、特殊漆牆面與唯一的背光石材牆（[English](https://ondesignlabltd.com/en/journal/residence-r/)）
+- [一個家，三種音量](https://ondesignlabltd.com/journal/residence-r/)：住宅案 Residence R——把一道後門藏進牆面，讓客餐廚成為同一件事、暖灰梯度、特殊漆牆面與背光石材牆（[English](https://ondesignlabltd.com/en/journal/residence-r/)）
 - [誤差要在哪裡發生——一座中島的切割](https://ondesignlabltd.com/journal/residence-r-island/)：多面切角中島為什麼不在現場打樣，而是在數位模型裡算完、切割機下料（[English](https://ondesignlabltd.com/en/journal/residence-r-island/)）
 - [柱子動不了，那就讓其他東西動](https://ondesignlabltd.com/journal/residence-c/)：住宅案 Residence C——兩根拆不掉的戶內柱，如何用連續弧面吃進牆裡；三個圓的上下對位、從石材萃出來的灰度、無框門後的書房與主臥
 - [曲面沒有通解——機器做形，人做面](https://ondesignlabltd.com/journal/residence-c-curves/)：曲面石材為什麼機器只能下料、霧面只能手磨；浴室圓角用 3D 列印直接成型當基底；樑身造型側板讓投影機不露臉
