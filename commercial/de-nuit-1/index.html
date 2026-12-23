@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6VJY51HQTQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6VJY51HQTQ');
+  // ON-contact-tracking：有人點 Email、Instagram 或 Contact 時送一筆 GA 事件（詢問追蹤）
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a');
+    if (!a) return;
+    var h = a.getAttribute('href') || '', p = location.pathname;
+    if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { page_path: p });
+    else if (/instagram\.com/i.test(h)) gtag('event', 'contact_instagram', { page_path: p });
+    else if (/(^|\/)contact\/?$/.test(h.split('#')[0].split('?')[0])) gtag('event', 'contact_page_click', { page_path: p });
+  });
+</script>
+
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>de nuit 一代 &mdash; ON Design Lab</title>
+<meta name="description" content="de nuit 一代 — 台北大安區法式餐廳，2019。廚房放在用餐區正中央，U 型吧檯圍著它，客人坐三面。｜ON Design Lab 昂衍室內設計">
+<meta property="og:title" content="de nuit 一代 &mdash; ON Design Lab">
+<meta property="og:image" content="https://ondesignlabltd.com/images/de-nuit-1/00.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ondesignlabltd.com/commercial/de-nuit-1/">
+<link rel="stylesheet" href="/assets/css/project.css?v=2.62">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "CreativeWork", "name": "de nuit 一代", "url": "https://ondesignlabltd.com/commercial/de-nuit-1/", "image": "https://ondesignlabltd.com/images/de-nuit-1/00.jpg", "genre": "餐飲空間設計", "inLanguage": "zh-Hant", "creator": {"@type": "Organization", "@id": "https://ondesignlabltd.com/#organization", "name": "ON Design Lab"}, "locationCreated": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "台北市大安區", "addressCountry": "TW"}}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ON Design Lab", "item": "https://ondesignlabltd.com/"}, {"@type": "ListItem", "position": 2, "name": "Commercial", "item": "https://ondesignlabltd.com/commercial/"}, {"@type": "ListItem", "position": 3, "name": "de nuit 一代", "item": "https://ondesignlabltd.com/commercial/de-nuit-1/"}]}
+</script>
+<link rel="preload" href="/assets/fonts/NotoSansTC-ON.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/type.css?v=2.121">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..500&amp;display=swap" media="print" onload="this.media='all'">
+</head>
+<body>
+
+<nav>
+  <a href="/" class="logo on-logo"><img class="on-mark" src="/assets/ON_mark_white.png" alt="ON" width="44" height="22"><span class="on-word">Design Lab</span></a>
+  <ul>
+    <li><a href="/commercial/">Commercial</a></li>
+    <li><a href="/residential/">Residential</a></li>
+    <li><a href="/info/">Info</a></li>
+    <li><a href="/journal/">Journal</a></li>
+    <li><a href="/faq/">FAQ</a></li>
+    <li><a href="/contact/">Contact</a></li>
+    <li><a href="/en/commercial/">EN</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <picture><source srcset="../../images/de-nuit-1/00-1200.webp 1200w, ../../images/de-nuit-1/00.webp 3000w" sizes="100vw" type="image/webp"><img src="../../images/de-nuit-1/00.jpg" fetchpriority="high" loading="eager" decoding="async" alt="de nuit 一代｜餐飲空間設計 — U 型吧檯圍著中島，客人坐三面"></picture>
+  <div class="hero-caption">
+    <h1 class="hero-title">de nuit 一代</h1>
+    <p class="hero-tags">餐飲空間 &middot; Taipei</p>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="intro">
+    <p class="intro-zh">把廚房放在餐廳正中央，會是什麼樣子？</p>
+    <p class="intro-en">What does a restaurant look like with the kitchen at its centre?</p>
+  </div>
+
+  <dl class="facts">
+    <div><dt>空間類型 <span>Type</span></dt><dd>餐飲空間 · F&B</dd></div>
+    <div><dt>業態 <span>Business</span></dt><dd>法式料理 · French fine dining</dd></div>
+    <div><dt>地點 <span>Location</span></dt><dd>台北市 · Taipei</dd></div>
+    <div><dt>面積 <span>Area</span></dt><dd>65 坪</dd></div>
+    <div><dt>完工年份 <span>Completed</span></dt><dd>2019</dd></div>
+  </dl>
+
+  <div class="mag-row r-full">
+    <div class="mag-cell wide"><picture><source srcset="../../images/de-nuit-1/01-1200.webp 1200w, ../../images/de-nuit-1/01.webp 3000w" sizes="(max-width:600px) 100vw, 1100px" type="image/webp"><img src="../../images/de-nuit-1/01.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — U 型吧檯正面，廚師在中間備餐"></picture></div>
+  </div>
+  <div class="text-break">
+    <p class="tb-num">01</p>
+    <p class="tb-zh">一開始就想做 open kitchen。廚房搬進用餐區正中央，淺色檯面的 U 型吧檯圍著它走，客人坐三面，廚師在中間。做菜的動作，每個位子都看得見。</p>
+    <p class="tb-en">We wanted an open kitchen from the start. It moved to the centre of the dining room, with a pale U-shaped counter wrapped around it: guests on three sides, chefs in the middle. Every seat can watch the cooking.</p>
+  </div>
+  <div class="mag-row r-full">
+    <div class="mag-cell wide"><picture><source srcset="../../images/de-nuit-1/02-1200.webp 1200w, ../../images/de-nuit-1/02.webp 3000w" sizes="(max-width:600px) 100vw, 1100px" type="image/webp"><img src="../../images/de-nuit-1/02.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 兩座深色中島與銅色保溫燈"></picture></div>
+  </div>
+  <div class="text-break">
+    <p class="tb-num">02</p>
+    <p class="tb-zh">兩座深色中島並排在吧檯裡面，上方垂著一排銅色保溫燈。細長的燈管沿著吧檯折過轉角，光一塊一塊落在檯面上。其他地方都壓暗，眼睛自然會停在料理上。</p>
+    <p class="tb-en">Two dark islands stand side by side inside the counter, under a row of copper heat lamps. A slender light follows the bar and turns the corner with it, dropping pools of light on the top. Everything else is kept dark, so the eye settles on the food.</p>
+  </div>
+  <div class="mag-row r-half">
+    <div class="mag-cell sq"><picture><source srcset="../../images/de-nuit-1/03-1200.webp 1200w, ../../images/de-nuit-1/03.webp 3000w" sizes="(max-width:600px) 100vw, 550px" type="image/webp"><img src="../../images/de-nuit-1/03.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 門外望向吧檯，牆上是圓球壁燈"></picture></div>
+    <div class="mag-cell sq"><picture><source srcset="../../images/de-nuit-1/04-1200.webp 1200w, ../../images/de-nuit-1/04.webp 3000w" sizes="(max-width:600px) 100vw, 550px" type="image/webp"><img src="../../images/de-nuit-1/04.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 走道盡頭看見吧檯"></picture></div>
+  </div>
+  <div class="text-break">
+    <p class="tb-num">03</p>
+    <p class="tb-zh">布幔在天花上一格一格垂成波浪，牆面上半是暖米色，下半是深藍。中間一道腰線泛著藍綠色的光，從走道一路帶到吧檯。</p>
+    <p class="tb-en">Fabric hangs across the ceiling bay by bay in waves. The walls are warm beige above and deep blue below, and between them a band with a blue-green shimmer runs from the corridor to the bar.</p>
+  </div>
+  <div class="mag-row r-full">
+    <div class="mag-cell wide"><picture><source srcset="../../images/de-nuit-1/05-1200.webp 1200w, ../../images/de-nuit-1/05.webp 3000w" sizes="(max-width:600px) 100vw, 1100px" type="image/webp"><img src="../../images/de-nuit-1/05.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 入口水磨石走廊與長虹玻璃門"></picture></div>
+  </div>
+  <div class="mag-row r-half">
+    <div class="mag-cell tall"><picture><source srcset="../../images/de-nuit-1/06-1200.webp 1200w, ../../images/de-nuit-1/06.webp 3000w" sizes="(max-width:600px) 100vw, 550px" type="image/webp"><img src="../../images/de-nuit-1/06.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 深藍牆面、發光腰線與牆腳燈帶"></picture></div>
+    <div class="mag-cell tall"><picture><source srcset="../../images/de-nuit-1/07-1200.webp 1200w, ../../images/de-nuit-1/07.webp 2098w" sizes="(max-width:600px) 100vw, 550px" type="image/webp"><img src="../../images/de-nuit-1/07.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 接待室，古典扶手椅與彩色條紋沙發"></picture></div>
+  </div>
+  <div class="text-break">
+    <p class="tb-num">04</p>
+    <p class="tb-zh">從街上走到吧檯，中間隔著一段路。先是水磨石走廊和一扇透著暖光的長虹玻璃門，再來是接待室，古典扶手椅對著彩色條紋沙發。牆腳的燈帶一直跟著，外面的白天在這裡慢慢變成晚上。</p>
+    <p class="tb-en">Between the street and the bar there is a stretch to walk. First a terrazzo corridor and a fluted-glass door glowing from within, then a reception room where classical armchairs face a striped sofa. Light follows along the foot of the wall, and the daylight outside slowly turns into evening.</p>
+  </div>
+  <div class="mag-row r-full">
+    <div class="mag-cell wide"><picture><source srcset="../../images/de-nuit-1/08-1200.webp 1200w, ../../images/de-nuit-1/08.webp 3000w" sizes="(max-width:600px) 100vw, 1100px" type="image/webp"><img src="../../images/de-nuit-1/08.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 走道牆上的鏡子"></picture></div>
+  </div>
+  <div class="mag-row r-third">
+    <div class="mag-cell tall"><picture><source srcset="../../images/de-nuit-1/09-1200.webp 1200w, ../../images/de-nuit-1/09.webp 1954w" sizes="(max-width:600px) 100vw, 367px" type="image/webp"><img src="../../images/de-nuit-1/09.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 深藍色洗手間"></picture></div>
+    <div class="mag-cell tall"><picture><source srcset="../../images/de-nuit-1/10-1200.webp 1200w, ../../images/de-nuit-1/10.webp 2001w" sizes="(max-width:600px) 100vw, 367px" type="image/webp"><img src="../../images/de-nuit-1/10.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 酒紅色洗手間"></picture></div>
+    <div class="mag-cell tall"><picture><source srcset="../../images/de-nuit-1/11-1200.webp 1200w, ../../images/de-nuit-1/11.webp 2004w" sizes="(max-width:600px) 100vw, 367px" type="image/webp"><img src="../../images/de-nuit-1/11.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 從走道看進洗手間"></picture></div>
+  </div>
+  <div class="text-break">
+    <p class="tb-num">05</p>
+    <p class="tb-zh">洗手間有兩間，一間深藍，一間酒紅，用的是同樣的銅色水盆和綠色石材檯面。走道的牆上掛著一面一面不同的鏡子。同一個地方，後來又長出另一個樣子，那是二代。</p>
+    <p class="tb-en">There are two restrooms, one deep blue and one wine red, with the same copper basins and green stone tops. The corridor wall is hung with mirrors, no two alike. The same address later took on another form. That is the second generation.</p>
+  </div>
+  <div class="mag-row r-full">
+    <div class="mag-cell wide"><picture><source srcset="../../images/de-nuit-1/12-1200.webp 1200w, ../../images/de-nuit-1/12.webp 3000w" sizes="(max-width:600px) 100vw, 1100px" type="image/webp"><img src="../../images/de-nuit-1/12.jpg" loading="lazy" alt="de nuit 一代｜餐飲空間設計 — 夜晚的街面，左邊是 La Vie，右邊是 de nuit"></picture></div>
+  </div>
+
+  <p class="thumb-label">All Photos</p>
+  <div class="thumb-strip">
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/01-1200.webp 1200w, ../../images/de-nuit-1/01.webp 3000w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/01.jpg" alt="de nuit 一代｜餐飲空間設計 — U 型吧檯正面，廚師在中間備餐"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/02-1200.webp 1200w, ../../images/de-nuit-1/02.webp 3000w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/02.jpg" alt="de nuit 一代｜餐飲空間設計 — 兩座深色中島與銅色保溫燈"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/03-1200.webp 1200w, ../../images/de-nuit-1/03.webp 3000w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/03.jpg" alt="de nuit 一代｜餐飲空間設計 — 門外望向吧檯，牆上是圓球壁燈"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/04-1200.webp 1200w, ../../images/de-nuit-1/04.webp 3000w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/04.jpg" alt="de nuit 一代｜餐飲空間設計 — 走道盡頭看見吧檯"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/05-1200.webp 1200w, ../../images/de-nuit-1/05.webp 3000w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/05.jpg" alt="de nuit 一代｜餐飲空間設計 — 入口水磨石走廊與長虹玻璃門"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/06-1200.webp 1200w, ../../images/de-nuit-1/06.webp 3000w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/06.jpg" alt="de nuit 一代｜餐飲空間設計 — 深藍牆面、發光腰線與牆腳燈帶"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/07-1200.webp 1200w, ../../images/de-nuit-1/07.webp 2098w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/07.jpg" alt="de nuit 一代｜餐飲空間設計 — 接待室，古典扶手椅與彩色條紋沙發"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/08-1200.webp 1200w, ../../images/de-nuit-1/08.webp 3000w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/08.jpg" alt="de nuit 一代｜餐飲空間設計 — 走道牆上的鏡子"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/09-1200.webp 1200w, ../../images/de-nuit-1/09.webp 1954w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/09.jpg" alt="de nuit 一代｜餐飲空間設計 — 深藍色洗手間"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/10-1200.webp 1200w, ../../images/de-nuit-1/10.webp 2001w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/10.jpg" alt="de nuit 一代｜餐飲空間設計 — 酒紅色洗手間"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/11-1200.webp 1200w, ../../images/de-nuit-1/11.webp 2004w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/11.jpg" alt="de nuit 一代｜餐飲空間設計 — 從走道看進洗手間"></picture></div>
+    <div class="thumb"><picture><source srcset="../../images/de-nuit-1/12-1200.webp 1200w, ../../images/de-nuit-1/12.webp 3000w" sizes="100px" type="image/webp"><img loading="lazy" src="../../images/de-nuit-1/12.jpg" alt="de nuit 一代｜餐飲空間設計 — 夜晚的街面，左邊是 La Vie，右邊是 de nuit"></picture></div>
+  </div>
+
+  <div class="page-cta">
+    <p class="cta-zh">帶著平面圖和想法來聊，不用先決定。</p>
+    <p class="cta-en">Bring your floor plan and your ideas. Nothing needs to be decided yet.</p>
+    <div class="cta-links">
+      <a href="/commercial/de-nuit/" class="cta-link">看二代 Second Generation →</a>
+      <a href="/contact/" class="cta-link">來聊聊 Contact →</a>
+      <a href="https://www.instagram.com/ondesignlabltd/" target="_blank" rel="noopener" class="cta-link">Instagram →</a>
+    </div>
+  </div>
+
+  <div class="proj-nav">
+    <a href="/commercial/de-nuit/">&larr; de nuit 二代</a>
+    <a href="/commercial/" class="back">Commercial</a>
+    <a href="/commercial/r-sanderson/">R. Sanderson &rarr;</a>
+  </div>
+
+</div>
+
+<div id="lb">
+  <button id="lb-close" aria-label="Close">&times;</button>
+  <button id="lb-prev">&#8249;</button>
+  <img id="lb-img" src="" alt="de nuit 一代｜餐飲空間設計">
+  <button id="lb-next">&#8250;</button>
+  <span id="lb-counter"></span>
+</div>
+<script src="/assets/js/lightbox.js?v=2.121" defer></script>
+
+<script src="/assets/js/nav.js?v=2.121" defer></script>
+<script src="/assets/js/sound.js?v=2.121" defer></script>
+</body>
+</html>
