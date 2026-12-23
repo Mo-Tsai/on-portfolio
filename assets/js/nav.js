@@ -173,4 +173,22 @@
   }
 
   window.ONNav = { go: function (href) { go(new URL(href, location.href), true); } };
+
+  /* ── v2.121：從英文頁點進作品頁（作品頁中英同一頁）時，選單與連結維持英文 ── */
+  var K_LANG = 'on_lang';
+  function keepLang() {
+    var p = location.pathname, work = /^\/(commercial|residential)\/[^\/]+\//.exec(p), en = false;
+    try {
+      if (!work) { sessionStorage.setItem(K_LANG, /^\/en(\/|$)/.test(p) ? 'en' : 'zh'); return; }
+      en = sessionStorage.getItem(K_LANG) === 'en';
+    } catch (e) { return; }
+    if (!en) return;
+    [].slice.call(document.querySelectorAll('a[href^="/"]')).forEach(function (a) {
+      var h = a.getAttribute('href');
+      if (a.textContent.trim() === 'EN') { a.textContent = '中文'; a.setAttribute('href', '/' + work[1] + '/'); return; }
+      if (/^\/($|(commercial|residential|info|faq|contact|about|process|restaurant-design)\/$|journal\/)/.test(h)) a.setAttribute('href', '/en' + h);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', keepLang); else keepLang();
+  document.addEventListener('on:navigate', keepLang);
 })();

@@ -1,6 +1,6 @@
 /* ============================================================
    ON Design Lab — 全站字型設定
-   依據：09_媒體與素材\ONdesignlab\_品牌規範\ON_字體規範.md
+   依據：ON 字體規範（內部文件）
    網頁：標題 39px ExtraLight ／ 副標 25px Light ／ 內文 16px Regular
          中文行高 1.85、英文 1.6、標題 1.25
 
@@ -81,3 +81,27 @@ html, body, button, input, select, textarea { font-family: var(--font); }
 /* info 得獎清單：左欄吃剩餘寬度，右欄最多一半；換行時兩行平均，不留單字 */
 .recognition-item > span:first-child { flex: 1 1 0; min-width: 0; }
 .recognition-detail { flex: 0 1 auto; max-width: 50%; text-wrap: balance; }
+
+/* ── v2.121：重要小字調亮（對比 ≥ 4.5）──
+   只調三類：選單與頁尾連結、聯絡與詢問、作品說明的英文。字級、版面、底色不變。 */
+nav ul li a { opacity: .62; }
+.nav-link:not(.active):not(:hover) { color: #9a9a92; }
+.bottom-nav:not(:hover), .bottom a:not(:hover) { color: #9a9a92; }
+.intro-en, .tb-en { opacity: .55; }
+.proj-nav a, .proj-nav .back { opacity: .58; }
+.page-cta .cta-zh { opacity: .72; }
+.page-cta .cta-en { opacity: .55; }
+.cta-link { opacity: .7; }
+.cta-link:hover { opacity: 1; }
+.service-sub { opacity: .58; }
+.contact-link { opacity: .75; }
+footer a { opacity: .58; }
+
+/* 標題改用 h1 標籤後，外觀照原本的 class（:where 不蓋過各頁設定） */
+:where(h1) { font-weight: inherit; margin: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* 手機頁尾留空，連結不會被左下角的 Sound 開關蓋住 */
+@media (max-width: 880px) {
+  body:has(#on-sound)::after { content: ""; display: block; height: 48px; }
+}

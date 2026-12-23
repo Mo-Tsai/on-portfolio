@@ -8,7 +8,7 @@
    - 音量 0.5、淡入 0.4 秒（Mo 09-28）。不設 navigator.audioSession（保留 iOS 靜音鍵會讓網頁無聲）。
    - 換歌（交叉淡化）的程式碼仍在，但 TRACKS 只有 no1、trackFor() 永遠回 no1 → 不會觸發。
      之後要分線：TRACKS 加曲子、trackFor() 改回依網址回傳、音檔放 /assets/audio/（曲庫原稿在
-     09_媒體與素材\ONdesignlab\_品牌規範\聲音\曲庫）。
+     內部曲庫）。
    v2.108（Mo 11-05 定）：工法影片（Journal 的 YouTube）一播，音樂淡出；影片播完、按暫停、或換頁，音樂淡回來。
    - 「被壓住」狀態：ONSound.hold(reason)／ONSound.release(reason)，reason 用 Set 記（可多個，目前只有 'video'，由 /assets/js/tv.js 叫）。
      hold：在播就把 master 淡到 0（CFG.fadeOut）；release：reason 清空且開關是開 → 在播就淡回 CFG.volume（CFG.resumeFade），沒在播就開始播。
@@ -503,7 +503,7 @@
       Promise.all([load('intro'), load('no1')]).then(fixIntroTail, function () {});
       return;
     }
-    load(want);
+    /* v2.121：內頁不先下載音樂，第一次互動（onGesture → resumeLoop）才下載 */
     if (!unlocked()) return;
     /* 瀏覽器本來就准出聲（少數情況）：直接開始 */
     if (ensureCtx() && ctx.state === 'running') resumeLoop();
