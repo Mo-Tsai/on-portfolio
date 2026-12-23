@@ -33,7 +33,7 @@
 - [怎麼選商業空間設計公司，第一次見面可以問的八個問題](https://ondesignlabltd.com/journal/choosing-a-commercial-design-firm/)：在台北選商業空間設計公司，第一次見面可以問的八個問題（[English](https://ondesignlabltd.com/en/journal/choosing-a-commercial-design-firm/)）
 - [一個家，三種音量](https://ondesignlabltd.com/journal/residence-r/)：住宅案 Residence R——把一道後門藏進牆面，讓客餐廚成為同一件事、暖灰梯度、特殊漆牆面與背光石材牆（[English](https://ondesignlabltd.com/en/journal/residence-r/)）
 - [誤差要在哪裡發生——一座中島的切割](https://ondesignlabltd.com/journal/residence-r-island/)：多面切角中島為什麼不在現場打樣，而是在數位模型裡算完、切割機下料（[English](https://ondesignlabltd.com/en/journal/residence-r-island/)）
-- [柱子動不了，那就讓其他東西動](https://ondesignlabltd.com/journal/residence-c/)：住宅案 Residence C——兩根拆不掉的戶內柱，如何用連續弧面吃進牆裡；三個圓的上下對位、從石材萃出來的灰度、無框門後的書房與主臥
+- [柱子動不了，那就讓其他東西動](https://ondesignlabltd.com/journal/residence-c/)：住宅案 Residence C——兩根拆不掉的戶內柱，如何用連續弧面吃進牆裡；兩組圓的上下對位、從石材萃出來的灰度、無框門後的書房與主臥
 - [曲面沒有通解——機器做形，人做面](https://ondesignlabltd.com/journal/residence-c-curves/)：曲面石材為什麼機器只能下料、霧面只能手磨；浴室圓角用 3D 列印直接成型當基底；樑身造型側板讓投影機不露臉
 - [這一面石頭，是用手捏出來的](https://ondesignlabltd.com/journal/canyon-wall/)：商業空間裡一面自由曲面的岩層牆：圖畫不出來就沒有人做得出來，到現場一個點一個點捏出形狀，再切成件、刻好、拼回同一塊（[English](https://ondesignlabltd.com/en/journal/canyon-wall/)）
 - [看不到結構，是因為結構被光吃掉了](https://ondesignlabltd.com/journal/glowing-counter/)：看起來是桌面，卻要承重。發光檯面的中間一定要撐，撐在哪，影子就在哪。我們換了一種撐法，整條 8.1 公尺都亮著，放上東西也不塌。（[English](https://ondesignlabltd.com/en/journal/glowing-counter/)）
@@ -52,5 +52,5 @@
 
 - iF Design Award 2022（La Vie Wine Cellar）、MUSE Design Awards 2020 鉑金獎/金獎、AMP 美國建築大師獎 2020 榮譽提名、MAISON & OBJET 2020 銀獎、TID 臺灣設計獎 2020 提名
 - SBID 2023 亞洲最佳零售品牌空間、IDEA-TOPS 2023 亞洲前五、IDA 2023 銀獎、PARIS DNA 2023、TINTA 2023
-- IPDA 2024 年度前 100 名年輕設計師、PARIS GRANDPRIX 2024 最佳年輕設計公司、IIDA 2024 專案設計獎
+- IPDA 2024 年度前 100 名年輕設計師、PARIS GRANDPRIX 2024 最佳年輕設計公司、IIDA 2024 得獎
 - Michelin Guide 收錄（de nuit, Taipei）
