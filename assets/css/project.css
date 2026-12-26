@@ -16,6 +16,8 @@ nav ul li a:hover{opacity:1}
 .intro{max-width:720px;padding:5rem 2.5rem;border-bottom:1px solid var(--dim)}
 .intro-zh{font-size:16px;line-height:1.85;opacity:.75;margin-bottom:2.5rem}
 .intro-en{font-size:16px;line-height:1.6;opacity:.28;font-style:italic}
+.intro-lead{font-size:16px;line-height:1.85;opacity:.75;margin-top:2.5rem}
+.intro-lead-en{font-size:16px;line-height:1.6;opacity:.55;font-style:italic;margin-top:1.25rem}
 .plan-section{padding:4rem 2.5rem;border-bottom:1px solid var(--dim)}
 .plan-section.hidden{display:none}
 .plan-eyebrow{font-size:12.8px;letter-spacing:.22em;opacity:.22;text-transform:uppercase;margin-bottom:2rem}
